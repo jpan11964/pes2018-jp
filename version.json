@@ -1,9 +1,9 @@
 {
-  "versionCode": 10003,
-  "versionName": "1.0.3",
-  "apkUrl": "https://github.com/jpan11964/pes2018-jp/releases/download/v1.0.3/PES2018-JP-1.0.3.apk",
-  "apkSize": 44635612,
-  "sha256": "0233511bf5f542b02ae366bc6d40ff334cffd5e2c1b500e26483ff2ab4271865",
-  "notes_th": "1.0.3\n- เมนูใหม่ 'ดาวน์โหลดแพตช์': โหลดแพตช์ภาษาไทย (เมนู + เสียงพากย์) ในแอป กดครั้งเดียว ใส่คลังแพตช์และเปิดใช้ทันที\n- ปุ่ม 'รายงานปัญหาให้ผู้พัฒนา' ในหน้าเกี่ยวกับ\n- แก้การแสดงผลการ์ดอัปเดต",
-  "notes_en": "New Downloads page: get the Thai menu + commentary patch inside the app, added and switched on in one tap; a Report a problem button on the About page; update card fixes."
+  "versionCode": 10002,
+  "versionName": "1.0.2",
+  "apkUrl": "https://github.com/jpan11964/pes2018-jp/releases/download/v1.0.2/PES2018-JP-1.0.2.apk",
+  "apkSize": 44623324,
+  "sha256": "75161b7d48e791d762a2fdd3465b4bb939ef860d6c0c4873f06764f1f35cca59",
+  "notes_th": "1.0.2",
+  "notes_en": "1.0.2"
 }

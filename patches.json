@@ -1,0 +1,17 @@
+{
+  "patches": [
+    {
+      "id": "thai-patch",
+      "version": 1,
+      "name_th": "ภาษาไทย เมนู + เสียงพากย์",
+      "name_en": "Thai menu + commentary",
+      "desc_th": "เมนูภาษาไทยและเสียงพากย์ไทยในไฟล์เดียว ติดตั้งแล้วเปิดใช้ทันที เลือกภาษาเมนู/เสียงพากย์ได้ที่ ตั้งค่า > ภาษาในเกม",
+      "desc_en": "Thai menus and Thai commentary in one file. On as soon as it is added; choose the menu and commentary language in Settings > Game language.",
+      "file": "PES2018_THAI_Patch.zip",
+      "url": "https://github.com/jpan11964/pes2018-jp/releases/download/patches/PES2018_THAI_Patch.zip",
+      "size": 99574914,
+      "unpacked": 416280576,
+      "sha256": "6cb0f9437558a677c49215cc9291f5c40410d3fdcac9d4ed2d5ad3b1ad822c6b"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "versionCode": 10002,
+  "versionName": "1.0.2",
+  "apkUrl": "https://github.com/jpan11964/pes2018-jp/releases/download/v1.0.2/PES2018-JP-1.0.2.apk",
+  "apkSize": 44623324,
+  "sha256": "75161b7d48e791d762a2fdd3465b4bb939ef860d6c0c4873f06764f1f35cca59",
+  "notes_th": "1.0.2\n- ตั้งเฟรมเรตได้อิสระ 20-60 FPS (แถบเลื่อนทีละ 5)\n- พรีเซ็ตใหม่: ต่ำสุด 25 / ต่ำ 30 / กลาง 45 / สูง 60 / อัลตร้า 60 FPS และปุ่ม 'กำหนดเอง' ขึ้นเองเมื่อปรับค่าเอง\n- คลังแพตช์: เปิด/ปิดแพตช์ได้ทีละตัว ใส่ได้หลายตัว ตัวที่เพิ่มทีหลังอยู่ล่างและชนะเมื่อไฟล์ซ้ำ ไม่แตะไฟล์เกม\n- คลัง Edit แยก ใช้ได้ทีละชุด และปุ่มเล่นแบบไม่ใช้แพตช์\n- ติดตั้งแพตช์ไม่ต้องกันพื้นที่สำรองแล้ว (แก้ปัญหาขอพื้นที่ 14 GB)\n- ข้อความแจ้งปัญหาเป็นภาษาเข้าใจง่าย\n- ระบบอัปเดตแอปในตัว (หน้าเกี่ยวกับ)",
+  "notes_en": "Free frame limit 20-60 FPS; new presets and a Custom button; patch library with a switch per patch (the newest, at the bottom, wins); edit library; installs no longer reserve backup space; plain-language errors; in-app updates."
+}

@@ -1,9 +1,9 @@
 {
-  "versionCode": 20000,
-  "versionName": "2.0.0",
-  "apkUrl": "https://github.com/jpan11964/pes2018-jp/releases/download/v2.0.0/PES2018-JP-2.0.0.apk",
+  "versionCode": 20001,
+  "versionName": "2.0.1",
+  "apkUrl": "https://github.com/jpan11964/pes2018-jp/releases/download/v2.0.1/PES2018-JP-2.0.1.apk",
   "apkSize": 132404957,
-  "sha256": "2602edd75c77adaae212ed8775c3e0d2a22d79709515b632d054415b683fc719",
-  "notes_th": "• ย้ายตัวเกมเป็น NativeRender (VM GAMEDROID) ลื่นขึ้น รองรับ 30/60/120 FPS และ Vulkan 1.3\n• ระบบแพตช์ / Edit Data / Title Update 1.05 / เซฟเกม / ไดรเวอร์ GPU ใหม่ทั้งหมด\n• ปรับ UI ใหม่: รองรับหลายภาษา, ธีมสี, แถบแบต+เวลา, ป้าย FPS เลือกค่าเองได้, ปุ่มแผนทีม และปรับสีภาพ\n• แตกไฟล์เกมได้ทั้งโฟลเดอร์ / ISO / ZIP / RAR / 7Z และพัก/โหลดต่อได้",
-  "notes_en": "• Upgraded engine to NativeRender (VM GAMEDROID) with 30/60/120 FPS and Vulkan 1.3 support\n• New Patch / Edit Data / Title Update 1.05 / Saves / GPU Driver systems\n• Refreshed UI: multi-language, colour themes, battery & clock pill, customisable FPS HUD, team strategy button and colour grading\n• Supports game folders, ISO, ZIP, RAR, 7Z with resumable downloads"
+  "sha256": "264c9a921a26afe28827b9bf3b44c35fe74b91de8f8061c140d88f6fa20d722a",
+  "notes_th": "• ทดสอบระบบอัปเดตในแอป (2.0.0 → 2.0.1)",
+  "notes_en": "• In-app update test build (2.0.0 → 2.0.1)"
 }

@@ -1,9 +1,9 @@
 {
-  "versionCode": 20002,
-  "versionName": "2.0.2",
-  "apkUrl": "https://github.com/jpan11964/pes2018-jp/releases/download/v2.0.2/PES2018-JP-2.0.2.apk",
-  "apkSize": 132437725,
-  "sha256": "d62403498c52e66c517dd60bbf21fabfe422425f9ffd531d58c9b1d768ce59be",
-  "notes_th": "• ลงแพตช์ได้จริง\n• แก้ตัวเกมส์มีปัญหาในการดาวน์โหลด\n• ดาวน์โหลดต่อได้ตอนจอดับ/ออกจากแอป และโหลดต่อเองเมื่อเน็ตกลับมา\n• ย้ายแพตช์เข้า/ออกคลังได้โดยไม่ลบไฟล์\n• ดาวน์โหลดไดรเวอร์ GPU ในแอป และแก้แตกไฟล์เร็วขึ้น\n• แก้บั๊กอื่นๆ",
-  "notes_en": "• Patches now work in the game\n• Fixed problems downloading the game\n• Downloads carry on with the screen off or the app in the background, and resume when the internet is back\n• Move patches into and out of the library without deleting them\n• GPU driver downloads in the app, and faster unpacking\n• Other bug fixes"
+  "versionCode": 20003,
+  "versionName": "2.0.3",
+  "apkUrl": "https://github.com/jpan11964/pes2018-jp/releases/download/v2.0.3/PES2018-JP-2.0.3.apk",
+  "apkSize": 132466397,
+  "sha256": "cf238e5f5038b6ef85a3ad3a5a43ac64efbdb978df25478221eb8a6c981e76e1",
+  "notes_th": "- แก้เรื่องการลงแพตช์ (ให้สามารถอ่านได้ทั้งไฟล์เกมยูโรปและอเมริกา)\n- แก้ตัวเกมส์มีปัญหาในการดาวน์โหลด\n- แก้การเชื่อมต่อจอยมีปัญหา\n- เพิ่มแพตช์ใหม่ให้ดาวน์โหลด",
+  "notes_en": "- Fixed patch installation (supports both Europe and Americas game files)\n- Fixed game download issues\n- Fixed controller connection issues\n- Added new downloadable patches"
 }

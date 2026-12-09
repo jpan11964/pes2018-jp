@@ -1,9 +1,9 @@
 {
-  "versionCode": 20000,
-  "versionName": "2.0.0",
-  "apkUrl": "https://github.com/jpan11964/pes2018-jp/releases/download/v2.0.0/PES2018-JP-2.0.0.apk",
-  "apkSize": 132404957,
-  "sha256": "a03fdac92f1d717d695f91847877ee3b18673b7fc0b659003e49fa33c373a366",
-  "notes_th": "• ย้ายตัวเกมเป็น NativeRender (VM GAMEDROID) ลื่นขึ้น รองรับ 30/60/120 FPS และ Vulkan 1.3\n• ระบบแพตช์ / Edit Data / Title Update 1.05 / เซฟเกม (เชื่อมต่อเซฟ 1.x อัตโนมัติ) / ไดรเวอร์ GPU ใหม่ทั้งหมด\n• ปรับ UI ใหม่: รองรับหลายภาษา, ธีมสี, แถบแบต+เวลา, ป้าย FPS เลือกค่าเองได้, ปุ่มแผนทีม และปรับสีภาพ\n• แตกไฟล์เกมได้ทั้งโฟลเดอร์ / ISO / ZIP / RAR / 7Z และพัก/โหลดต่อได้\n• เพิ่มหน้าบังคับเปิดสิทธิ์ก่อนเริ่มใช้งาน และแจ้งเตือนอัปเดตในแอปอัตโนมัติ",
-  "notes_en": "• Upgraded engine to NativeRender (VM GAMEDROID) with 30/60/120 FPS and Vulkan 1.3 support\n• New Patch / Edit Data / Title Update 1.05 / Saves (auto-migrates 1.x saves) / GPU Driver systems\n• Refreshed UI: multi-language, colour themes, battery & clock pill, customisable FPS HUD, team strategy button and colour grading\n• Supports game folders, ISO, ZIP, RAR, 7Z with pause/resume downloads\n• Added startup permission gate and automatic in-app update dialog"
+  "versionCode": 20002,
+  "versionName": "2.0.2",
+  "apkUrl": "https://github.com/jpan11964/pes2018-jp/releases/download/v2.0.2/PES2018-JP-2.0.2.apk",
+  "apkSize": 132437725,
+  "sha256": "d62403498c52e66c517dd60bbf21fabfe422425f9ffd531d58c9b1d768ce59be",
+  "notes_th": "• ลงแพตช์ได้จริง\n• แก้ตัวเกมส์มีปัญหาในการดาวน์โหลด\n• ดาวน์โหลดต่อได้ตอนจอดับ/ออกจากแอป และโหลดต่อเองเมื่อเน็ตกลับมา\n• ย้ายแพตช์เข้า/ออกคลังได้โดยไม่ลบไฟล์\n• ดาวน์โหลดไดรเวอร์ GPU ในแอป และแก้แตกไฟล์เร็วขึ้น\n• แก้บั๊กอื่นๆ",
+  "notes_en": "• Patches now work in the game\n• Fixed problems downloading the game\n• Downloads carry on with the screen off or the app in the background, and resume when the internet is back\n• Move patches into and out of the library without deleting them\n• GPU driver downloads in the app, and faster unpacking\n• Other bug fixes"
 }

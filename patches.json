@@ -16,10 +16,13 @@
       "desc_th": "เลือกภาษาเมนู/เสียงพากย์ได้ที่ ตั้งค่า > ภาษาในเกม",
       "desc_en": "Choose the menu and commentary language in Settings > Game language.",
       "file": "PES2018_THAI_Patch.zip",
-      "url": "https://store-eu-par-9.gofile.io/download/direct/18501d90-9255-4b00-a3f8-cbf177f3fb33/PES2018_THAI_Patch.zip",
+      "url": "https://pub-9b8e3b023aa8452992c34557a6e2f685.r2.dev/thai-patch.zip",
       "size": 99574914,
       "unpacked": 416280576,
-      "sha256": "6cb0f9437558a677c49215cc9291f5c40410d3fdcac9d4ed2d5ad3b1ad822c6b"
+      "sha256": "6cb0f9437558a677c49215cc9291f5c40410d3fdcac9d4ed2d5ad3b1ad822c6b",
+      "mirrors": [
+        "https://store-eu-par-9.gofile.io/download/direct/18501d90-9255-4b00-a3f8-cbf177f3fb33/PES2018_THAI_Patch.zip"
+      ]
     },
     {
       "id": "elite-soccer-vip-2627",
@@ -37,10 +40,13 @@
       "desc_th": "",
       "desc_en": "",
       "file": "Patch Elite Soccer VIP 26-27.rar",
-      "url": "https://store8.gofile.io/download/direct/040c5f27-4ffe-4847-aa35-efed8e188f94/Patch%20Elite%20Soccer%20VIP%2026-27.rar",
+      "url": "https://pub-9b8e3b023aa8452992c34557a6e2f685.r2.dev/elite-soccer-vip-2627.rar",
       "size": 11761530964,
       "unpacked": 11761530964,
-      "sha256": ""
+      "sha256": "",
+      "mirrors": [
+        "https://store8.gofile.io/download/direct/040c5f27-4ffe-4847-aa35-efed8e188f94/Patch%20Elite%20Soccer%20VIP%2026-27.rar"
+      ]
     },
     {
       "id": "wg-patch-1718",
@@ -58,10 +64,13 @@
       "desc_th": "",
       "desc_en": "",
       "file": "PATCH COM ESTÁDIOS BY WG.zip",
-      "url": "https://store-eu-par-22.gofile.io/download/direct/788b5b0c-ba56-490d-ba92-44c5079293a7/PATCH%20COM%20EST%C3%81DIOS%20BY%20WG.zip",
+      "url": "https://pub-9b8e3b023aa8452992c34557a6e2f685.r2.dev/wg-patch-1718.zip",
       "size": 5119261711,
       "unpacked": 5448777728,
-      "sha256": ""
+      "sha256": "",
+      "mirrors": [
+        "https://store-eu-par-22.gofile.io/download/direct/788b5b0c-ba56-490d-ba92-44c5079293a7/PATCH%20COM%20EST%C3%81DIOS%20BY%20WG.zip"
+      ]
     },
     {
       "id": "kabang-patch-1718",
@@ -79,10 +88,13 @@
       "desc_th": "",
       "desc_en": "",
       "file": "Pes 2018 xbox 360 Patch KABANG.zip",
-      "url": "https://store-eu-par-20.gofile.io/download/direct/1a3b647b-dd64-4d4c-af80-30158a2b1f67/Pes%202018%20xbox%20360%20Patch%20KABANG.zip",
+      "url": "https://pub-9b8e3b023aa8452992c34557a6e2f685.r2.dev/kabang-patch-1718.zip",
       "size": 1025145870,
       "unpacked": 1079603200,
-      "sha256": ""
+      "sha256": "",
+      "mirrors": [
+        "https://store-eu-par-20.gofile.io/download/direct/1a3b647b-dd64-4d4c-af80-30158a2b1f67/Pes%202018%20xbox%20360%20Patch%20KABANG.zip"
+      ]
     }
   ]
 }

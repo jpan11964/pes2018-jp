@@ -1,9 +1,11 @@
 {
-  "versionCode": 20003,
-  "versionName": "2.0.3",
-  "apkUrl": "https://github.com/jpan11964/pes2018-jp/releases/download/v2.0.3/PES2018-JP-2.0.3.apk",
-  "apkSize": 132466397,
-  "sha256": "cf238e5f5038b6ef85a3ad3a5a43ac64efbdb978df25478221eb8a6c981e76e1",
-  "notes_th": "- แก้เรื่องการลงแพตช์ (ให้สามารถอ่านได้ทั้งไฟล์เกมยูโรปและอเมริกา)\n- แก้ตัวเกมส์มีปัญหาในการดาวน์โหลด\n- แก้การเชื่อมต่อจอยมีปัญหา\n- เพิ่มแพตช์ใหม่ให้ดาวน์โหลด",
-  "notes_en": "- Fixed patch installation (supports both Europe and Americas game files)\n- Fixed game download issues\n- Fixed controller connection issues\n- Added new downloadable patches"
+  "versionCode": 20004,
+  "versionName": "2.0.4",
+  "apkUrl": "https://github.com/jpan11964/pes2018-jp/releases/download/v2.0.4/PES2018-JP-2.0.4.apk",
+  "apkSize": 132515549,
+  "sha256": "bbc33864d70d8449f45be8d199b0b0fbd1c83d06e4c896fb95084772479684f4",
+  "notes_th": "- แก้ไขตัวดาวน์โหลดไม่ทำงาน\n- แก้ไขความละเอียดของภาพให้คงที่เสมอ\n- แก้ไขการแปลภาษาในบางจุดที่ยังขาด\n- ภาษาแอปตั้งตามภาษาของโทรศัพท์ตอนเปิดครั้งแรก\n- ปรับลิมิตเฟรมได้อิสระ 30–120 FPS ขยับเพิ่ม/ลดทีละ 1\n\n***คุณสามารถเลือกที่จะไม่อัพเดทได้ หากยังไม่มีปัญหาเหล่านี้",
+  "notes_en": "- Fixed the downloader not working\n- The picture resolution now stays fixed\n- Added missing translations in some places\n- The app now starts in your phone's language\n- Free frame rate limit from 30 to 120 FPS, in steps of 1\n\n***You can skip this update if you don't have these problems",
+  "notes_id": "- Memperbaiki pengunduh yang tidak berfungsi\n- Resolusi gambar kini selalu tetap\n- Menambahkan terjemahan yang masih kurang di beberapa bagian\n- Bahasa aplikasi mengikuti bahasa ponsel saat pertama dibuka\n- Batas frame rate bebas dari 30 sampai 120 FPS, naik/turun per 1\n\n***Kamu boleh tidak memperbarui jika belum mengalami masalah-masalah ini",
+  "notes_ar": "- إصلاح أداة التنزيل التي لم تكن تعمل\n- دقة الصورة أصبحت ثابتة دائماً\n- إضافة ترجمات كانت ناقصة في بعض الأماكن\n- لغة التطبيق تتبع لغة الهاتف عند فتحه لأول مرة\n- حد معدل الإطارات حر من 30 إلى 120 FPS، بزيادة أو نقصان 1\n\n***يمكنك عدم التحديث إذا لم تواجه هذه المشكلات"
 }
